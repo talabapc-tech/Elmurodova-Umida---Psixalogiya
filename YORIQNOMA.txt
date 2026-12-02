@@ -1,0 +1,32 @@
+"Tibbiy psixologiya va şaxslararo muloqot" fani — Raqamli taʼlim resursi (RTR)
+Muallif: Elmurodova Umida, Şahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi
+Yönalişlar: 50910208 – Hamşiralik işi; 50910204 – Davolaş işi (I semestr, 60 soat)
+
+KOMPYUTERDA IŞGA TUŞIRIŞ
+1. Butun "RTR_Psixologiya" papkasini fleşka yoki kompyuterga köçiring.
+2. "index.html" faylini Google Chrome, Microsoft Edge yoki Firefox brauzerida oçing.
+3. Internet talab qilinmaydi.
+
+TELEFONDA IŞGA TUŞIRIŞ (Android / iPhone)
+1. ZIP faylni telefonga yuklab oling va fayl menejerida arxivdan çiqaring.
+2. Papkadagi "index.html" faylini brauzerda oçing.
+Eslatma: ZIP içidan turib oçmang, avval arxivdan çiqaring.
+
+FOYDALANIŞ
+- Boş sahifada yönalişni tanlang: "Hamşiralik işi" yoki "Davolaş işi".
+  Har bir yönaliş öz KMR böyiça 20 ta mavzuni körsatadi.
+- Mavzu içida: Maʼruza, Plakatlar, Test (xato javob izohlari bilan), Luğat, Savollar, Maşq bölimlari.
+- Pastki panel (kompyuterda çap menyu): Mavzular, Testlar (yakuniy test — 30 savol), Luğat, Natijalar, Sozlamalar.
+- Sozlamalar: Yangi (ş, ç, ö, ğ) ↔ Anʼanaviy (sh, ch, oʻ, gʻ) alifbo almaştiriş, yoruğ/qoronği rejim,
+  matn ölçami, test izohlari, JSON zaxira va kompyuter uçun ZIP yuklab oliş.
+- Interaktiv maşqlar: baholaş şkalalari (GAD-7, PHQ-9, PSS-10), temperament testi,
+  "kvadrat nafas" relaksatsiya maşqi, SPIKES protokoli, vaziyatli masalalar.
+- Natijalar şu qurilmaning brauzerida saqlanadi.
+
+TARKIBI
+index.html            - boş sahifa (dasturiy qobiq)
+assets/app.css        - dizayn (mobil iOS va desktop sidebar, yoruğ va qoronği rejim)
+assets/app.js         - dastur
+assets/data.js        - fan va yönalişlar maʼlumoti (KMR böyiça)
+assets/topics/        - mavzular kontenti (t01 ... t26)
+assets/plakatlar/     - infografika-plakatlar (25 ta)
