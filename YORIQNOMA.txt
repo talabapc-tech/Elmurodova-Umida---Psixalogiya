@@ -1,6 +1,6 @@
 "Tibbiy psixologiya va şaxslararo muloqot" fani — Raqamli taʼlim resursi (RTR)
 Muallif: Elmurodova Umida, Şahrisabz Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi
-Yönalişlar: 50910208 – Hamşiralik işi; 50910204 – Davolaş işi (I semestr, 60 soat)
+Yönaliş: 50910208 – Hamşiralik işi (I semestr, 60 soat)
 
 KOMPYUTERDA IŞGA TUŞIRIŞ
 1. Butun "RTR_Psixologiya" papkasini fleşka yoki kompyuterga köçiring.
@@ -13,8 +13,7 @@ TELEFONDA IŞGA TUŞIRIŞ (Android / iPhone)
 Eslatma: ZIP içidan turib oçmang, avval arxivdan çiqaring.
 
 FOYDALANIŞ
-- Boş sahifada yönalişni tanlang: "Hamşiralik işi" yoki "Davolaş işi".
-  Har bir yönaliş öz KMR böyiça 20 ta mavzuni körsatadi.
+- Boş sahifada Hamşiralik işi KMR böyiça 20 ta mavzu körsatiladi.
 - Mavzu içida: Maʼruza, Plakatlar, Test (xato javob izohlari bilan), Luğat, Savollar, Maşq bölimlari.
 - Pastki panel (kompyuterda çap menyu): Mavzular, Testlar (yakuniy test — 30 savol), Luğat, Natijalar, Sozlamalar.
 - Sozlamalar: Yangi (ş, ç, ö, ğ) ↔ Anʼanaviy (sh, ch, oʻ, gʻ) alifbo almaştiriş, yoruğ/qoronği rejim,

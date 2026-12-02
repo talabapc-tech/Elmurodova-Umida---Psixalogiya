@@ -188,7 +188,9 @@
      BOŞ SAHIFA
      ====================================================== */
   function dirSeg(cls) {
-    return '<div class="seg ' + (cls || '') + '" role="group" aria-label="Yönaliş">' + Object.keys(P.directions).map(function (k) {
+    var ks = Object.keys(P.directions);
+    if (ks.length < 2) return '';
+    return '<div class="seg ' + (cls || '') + '" role="group" aria-label="Yönaliş">' + ks.map(function (k) {
       return '<button data-dir="' + k + '" aria-pressed="' + (k === dir) + '">' + esc(P.directions[k].name) + '</button>';
     }).join('') + '</div>';
   }
@@ -237,7 +239,7 @@
     openSheet('<div class="large-title" style="font-size:26px;margin-top:4px">Resurs haqida</div>' +
       '<div class="group">' +
       kv('Fan', M.title) + kv('Muallif', M.author) + kv('Muassasa', M.org) + kv('Hudud', M.region) + kv('Öquv yili', M.year) +
-      kv('Yönalişlar', Object.keys(P.directions).map(function (k) { return P.directions[k].code + ' – ' + P.directions[k].name; }).join('; ')) + '</div>' +
+      kv('Yönaliş', Object.keys(P.directions).map(function (k) { return P.directions[k].code + ' – ' + P.directions[k].name; }).join('; ')) + '</div>' +
       '<p class="section-f">Resurs internetsiz işlaydi: papkani kompyuter yoki telefonga köçirib, index.html faylini brauzerda oçing. Natijalar şu qurilmada saqlanadi.</p>' +
       '<div class="btn-row"><button class="btn gray" data-close>Yopiş</button></div>');
   }

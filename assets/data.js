@@ -70,33 +70,6 @@ window.PSX = {
         ["Terapevtik muloqot könikmalarini maşq qiliş, inqirozli vaziyat va nizolarda muloqot", "A", ["t21"]],
         ["Bemor va uning yaqinlari bilan professional muloqot (yakuniy amaliy maşğulot)", "A", ["t22"]]
       ]
-    },
-    d: {
-      name: "Davolaş işi",
-      code: "50910204",
-      hours: { jami: 60, nazariy: 32, amaliy: 8, mustaqil: 20 },
-      topics: [
-        ["Tibbiy psixologiya fanining predmeti, maqsad va vazifalari, rivojlaniş tarixi", "N", ["t01"]],
-        ["Psixik jarayonlar: sezgi, idrok, diqqat va xotira, ularning buzilişlari", "N", ["t02", "t03"]],
-        ["Tafakkur, nutq, emotsiya va iroda jarayonlari, ularning buzilişlari", "N", ["t04"]],
-        ["Psixologik tekşiriş usullari: kuzatiş, suhbat, test, anketa", "N", ["t05"]],
-        ["Psixologik baholaş şkalalari va anketalar (qörquv, xavotir, depressiya, stress)", "A", ["t06"]],
-        ["Psixologik test va kuzatuv natijalarini tahlil qiliş qoidalari, natijalar asosida xulosa yoziş", "N", ["t08", "t09"]],
-        ["Şaxs, temperament va xarakter tuşunçalari", "N", ["t10"]],
-        ["Bemorning yoşga xos psixologik xususiyatlari", "N", ["t11"]],
-        ["Kasallikka psixologik reaksiya turlari, kasallikning içki manzarasi", "N", ["t13"]],
-        ["Stress, psixologik moslaşuv va koping (coping) strategiyalar", "N", ["t14"]],
-        ["Psixologik yondaşuv turlari va tanlaş mezonlari", "N", ["t15"]],
-        ["Turli reaksiyadagi bemorlar bilan işlaş amaliyoti, vaziyatli masalalar (case-study) yeçiş", "A", ["t17"]],
-        ["Tibbiy etika va deontologiya tamoyillari, bemor huquqlari va tibbiy maxfiylik", "N", ["t18"]],
-        ["Muloqot psixologiyasi: verbal va noverbal muloqot, muloqotdagi tösiqlar", "N", ["t19"]],
-        ["Terapevtik muloqot: faol tinglaş, empatiya, qöllab-quvvatlaş (trening)", "A", ["t20"]],
-        ["Bemor va uning yaqinlari bilan professional muloqot", "N", ["t22"]],
-        ["Tibbiy etikaning asosiy prinsiplari: avtonomiya, zarar yetkazmaslik, foyda keltiriş, adolat, burç, hurmat va insonparvarlik", "N", ["t23"]],
-        ["Psixogigiyena va psixoprofilaktika. Psixoterapevtik usullar (kognitiv, suhbat, relaksatsiya)", "N", ["t24"]],
-        ["Turli yoş va toifadagi bemorlar (bolalar, kattalar, keksalar) bilan muloqot: ambulatoriya-poliklinika, terapiya, xirurgiya, ginekologiya, onkologiya", "N", ["t25"]],
-        ["Oğir va terminal holatdagi bemorlar hamda ularning yaqinlari bilan muloqot. “Yomon xabar”ni SPIKES usuli böyiça yetkaziş (rolli öyin, trening)", "A", ["t26"]]
-      ]
     }
   }
 };
