@@ -55,8 +55,8 @@
   }
   function loadMany(ids) { return Promise.all(ids.map(loadBlock)); }
 
-  /* ---------- Mavzu (tema) va matn ölçami ---------- */
-  function applyTheme() { document.documentElement.setAttribute('data-theme', get('theme', 'auto')); }
+  /* ---------- Har doim kunduzgi (yoruğ) rejim va matn ölçami ---------- */
+  function applyTheme() { document.documentElement.setAttribute('data-theme', 'light'); }
   applyTheme();
   var FS_MAP = { sm: 0.9, md: 1, lg: 1.12, xl: 1.24 };
   function applyFs() { document.documentElement.style.setProperty('--fs', String(FS_MAP[get('fs', 'md')] || 1)); }
@@ -742,11 +742,6 @@
       radioRow('data-al', 'new', 'Yangi özbek lotin alifbosi', 'Standart · <span data-no-conv>ş, ç, ö, ğ</span>', al === 'new') +
       radioRow('data-al', 'old', 'Anʼanaviy (eski) lotin alifbosi', 'Öqişga qulay muqobil · <span data-no-conv>sh, ch, oʻ, gʻ</span>', al === 'old') +
       '</div><p class="section-f">Tanlangan alifbo barça maʼruza, test, luğat, şkala, SPIKES va menyularga darhol qöllaniladi.</p>' +
-      '<div class="section-h">Köriniş (mavzu)</div><div class="group">' +
-      radioRow('data-th', 'auto', 'Tizim böyiça', 'Qurilma sozlamasiga moslaşadi', th === 'auto') +
-      radioRow('data-th', 'light', 'Yoruğ rejim', '', th === 'light') +
-      radioRow('data-th', 'dark', 'Qoronği rejim', '', th === 'dark') +
-      '</div>' +
       '<div class="section-h">Matn ölçami</div><div class="group"><div class="seg-fs">' +
       [['sm', 'Kiçik', '13px'], ['md', 'Oddiy', '15px'], ['lg', 'Katta', '17px'], ['xl', 'Juda katta', '18px']].map(function (x) {
         return '<button data-fs="' + x[0] + '" class="' + (fs === x[0] ? 'on' : '') + '" style="font-size:' + x[2] + '">' + x[1] + '</button>';

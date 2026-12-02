@@ -354,141 +354,112 @@ svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 @media print{body{padding-left:0!important}.tabbar,.nav,.seg-sticky{display:none}.view{padding:0;max-width:none}.lec,.card{box-shadow:none;border:1px solid #ddd}}
 
 /* =========================================================
-   Elmurodova Umida — Botanical Forest & Golden Amber LMS
-   (Butunlay alohida rang, joylaşuv va kartalar arxitekturasi)
+   Elmurodova Umida — Samsung One UI 7 (Faqat Kunduzgi Rejim)
    ========================================================= */
-:root{
-  --bg:#ECF2EE; --bg2:#FFFFFF; --bg3:#E2EBE5; --fill:rgba(20,83,45,.08); --fill2:rgba(20,83,45,.15);
-  --label:#0F2218; --label2:rgba(26,56,40,.68); --label3:rgba(26,56,40,.36); --sep:rgba(20,83,45,.14);
-  --bar:rgba(236,242,238,.88); --shadow:0 3px 12px rgba(13,38,27,.06),0 12px 28px rgba(13,38,27,.05);
-  --blue:#15803D; --green:#0F766E; --indigo:#166534; --orange:#C27803; --pink:#B45309; --purple:#1E6B52;
-  --red:#B91C1C; --teal:#0E7490; --yellow:#CA8A04;
-  --gold:#D97706; --forest:#0D261B;
-  --r:16px; --r-lg:24px;
+:root,
+:root[data-theme="auto"],
+:root[data-theme="light"],
+:root[data-theme="dark"]{
+  --bg:#F4F6F9; --bg2:#FFFFFF; --bg3:#EEF2F6; --fill:rgba(2,132,199,.07); --fill2:rgba(2,132,199,.14);
+  --label:#111827; --label2:#5B6575; --label3:#9CA3AF; --sep:rgba(15,23,42,.08);
+  --bar:rgba(244,246,249,.92); --shadow:0 2px 10px rgba(15,23,42,.04),0 8px 24px rgba(15,23,42,.04);
+  --blue:#0284C7; --green:#16A34A; --indigo:#0284C7; --orange:#EA580C; --pink:#DB2777; --purple:#7C3AED;
+  --red:#DC2626; --teal:#0D9488; --yellow:#CA8A04;
+  --r:26px; --r-lg:30px;
+  --font:"SamsungOne","Samsung Sans","SamsungOneUI","Roboto","Segoe UI Variable","Segoe UI",system-ui,-apple-system,sans-serif;
+  color-scheme:light!important;
 }
 @media (prefers-color-scheme:dark){
-  :root[data-theme="auto"]{
-    --bg:#08130E; --bg2:#102119; --bg3:#183024; --fill:rgba(74,222,128,.11); --fill2:rgba(74,222,128,.2);
-    --label:#ECFDF5; --label2:rgba(209,250,229,.68); --label3:rgba(209,250,229,.34); --sep:rgba(74,222,128,.16);
-    --bar:rgba(8,19,14,.86); --shadow:none;
-    --blue:#4ADE80; --green:#2DD4BF; --indigo:#34D399; --orange:#FBBF24; --pink:#F59E0B; --purple:#6EE7B7;
-    --red:#F87171; --teal:#38BDF8; --yellow:#FDE047;
-    --gold:#F59E0B; --forest:#06120C;
+  :root,
+  :root[data-theme="auto"],
+  :root[data-theme="dark"]{
+    --bg:#F4F6F9; --bg2:#FFFFFF; --bg3:#EEF2F6; --fill:rgba(2,132,199,.07); --fill2:rgba(2,132,199,.14);
+    --label:#111827; --label2:#5B6575; --label3:#9CA3AF; --sep:rgba(15,23,42,.08);
+    --bar:rgba(244,246,249,.92); --shadow:0 2px 10px rgba(15,23,42,.04),0 8px 24px rgba(15,23,42,.04);
+    --blue:#0284C7; --green:#16A34A; --indigo:#0284C7; --orange:#EA580C; --pink:#DB2777; --purple:#7C3AED;
+    --red:#DC2626; --teal:#0D9488; --yellow:#CA8A04;
+    color-scheme:light!important;
   }
 }
-:root[data-theme="dark"]{
-  --bg:#08130E; --bg2:#102119; --bg3:#183024; --fill:rgba(74,222,128,.11); --fill2:rgba(74,222,128,.2);
-  --label:#ECFDF5; --label2:rgba(209,250,229,.68); --label3:rgba(209,250,229,.34); --sep:rgba(74,222,128,.16);
-  --bar:rgba(8,19,14,.86); --shadow:none;
-  --blue:#4ADE80; --green:#2DD4BF; --indigo:#34D399; --orange:#FBBF24; --pink:#F59E0B; --purple:#6EE7B7;
-  --red:#F87171; --teal:#38BDF8; --yellow:#FDE047;
-  --gold:#F59E0B; --forest:#06120C;
-}
 
-body{
-  background-color:var(--bg);
-  background-image:radial-gradient(rgba(20,83,45,.07) 1px,transparent 1px);
-  background-size:22px 22px;
-}
+body{background:#F4F6F9;color:#111827;font-family:var(--font);letter-spacing:-.005em}
 
-/* Serif akademik sarlavhalar */
-.large-title,.hero h1,.h2{font-family:Georgia,"Palatino Linotype",serif;letter-spacing:-.015em}
-.section-h{color:var(--indigo);font-weight:700;letter-spacing:.06em;margin:26px 4px 10px}
+/* One UI 7 Viewing Area (kengaytirilgan yumşoq sarlavha) */
+.large-title{font-size:36px;font-weight:700;letter-spacing:-.02em;padding:10px 6px 8px;color:#0F172A}
+.eyebrow{font-size:13px;font-weight:700;color:#0284C7;letter-spacing:.04em;margin-left:6px}
+.section-h{font-size:13.5px;font-weight:700;text-transform:none;color:#0284C7;margin:24px 18px 8px;letter-spacing:0}
+.h2{font-size:23px;font-weight:700;letter-spacing:-.015em;color:#0F172A}
 
-/* Asimmetrik zumrad-oltin Hero banner */
+/* One UI 7 Hero — yumşoq osmon-moviy va zumrad gradient */
 .hero{
-  background:linear-gradient(125deg,#0B2419 0%,#14532D 58%,#1F6F4A 100%);
-  border:1px solid rgba(250,204,21,.28);
-  border-left:6px solid #EAB308;
-  border-radius:var(--r-lg);
+  border-radius:30px;
   padding:28px 26px 24px;
-  box-shadow:0 14px 34px rgba(11,36,25,.22);
+  background:linear-gradient(135deg,#0369A1 0%,#0284C7 48%,#0D9488 100%);
+  box-shadow:0 12px 32px rgba(2,132,199,.22);
+  border:0;
 }
-.hero::after{
-  width:210px;height:210px;right:18px;top:50%;transform:translateY(-50%);
-  border-radius:50%;background:none;
-  border:2px dashed rgba(253,224,71,.28);
-}
-.hero::before{
-  content:"Ψ";right:64px;top:50%;bottom:auto;transform:translateY(-52%);
-  font:700 104px/1 Georgia,serif;color:rgba(253,224,71,.26);
-}
-.hero small{color:#FDE68A;letter-spacing:.08em}
-.hero .chip{background:rgba(253,224,71,.16);border:1px solid rgba(253,224,71,.34);color:#FEF9C3}
+.hero::after{width:220px;height:220px;right:-40px;top:-50px;background:rgba(255,255,255,.14);border-radius:50%}
+.hero::before{content:"Ψ";right:24px;bottom:-16px;font:700 124px/1 Georgia,serif;color:rgba(255,255,255,.16)}
+.hero .chip{background:rgba(255,255,255,.22);color:#fff;border-radius:999px;padding:6px 13px;font-weight:600}
 
-/* Statistika kartalari — oltin-yashil tepa chiziqli */
-.stat{border:1px solid var(--sep);border-top:4px solid var(--indigo);border-radius:16px;padding:14px 14px 12px}
-.stat:nth-child(even){border-top-color:var(--gold)}
-.stat b{font-family:Georgia,serif}
-
-/* Segmented control -> Yengil kapsula tablar */
-.seg{background:var(--bg2);border:1px solid var(--sep);border-radius:999px;padding:4px;gap:4px;box-shadow:var(--shadow)}
-.seg button{border-radius:999px;padding:8px 14px;font-weight:600;color:var(--label2)}
-.seg button[aria-pressed="true"]{background:var(--indigo)!important;color:#fff!important;box-shadow:0 4px 12px rgba(20,83,45,.28)}
-:root[data-theme="dark"] .seg button[aria-pressed="true"]{background:#16A34A!important;color:#052E16!important}
-
-/* Mavzular ro'yxati -> Mustaqil Bento kartalar (iOS ro'yxatiga o'xshamaydi!) */
-.group{background:var(--bg2);border:1px solid var(--sep);border-radius:18px}
-.group:has(.sec-grid){background:transparent;border:0;box-shadow:none;overflow:visible}
-.sec-grid{display:grid;grid-template-columns:1fr;gap:12px}
-.sec-grid .row{
-  border-radius:16px;
-  border:1px solid var(--sep);
-  border-left:5px solid var(--c,var(--indigo));
+/* One UI 7 yumaloq oq kartalar va squircle ikonkalar */
+.group,.card,.lec,.stat{
+  background:#FFFFFF;
+  border-radius:26px;
+  border:0;
   box-shadow:var(--shadow);
-  padding:14px 16px;
-  transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;
 }
-.sec-grid .row + .row::before{display:none!important}
-.sec-grid .row:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(13,38,27,.12);border-color:var(--indigo)}
-.ic{border-radius:50%;box-shadow:0 3px 8px rgba(0,0,0,.14)}
-.card,.lec{border:1px solid var(--sep);border-radius:18px}
-.lec{border-top:3px solid var(--indigo)}
-.flash-face.front{background:linear-gradient(145deg,#0B2419,#15803D 62%,#CA8A04)!important}
+.group{padding:6px 0;overflow:hidden}
+.card,.lec{padding:20px}
+.stat{padding:16px 12px;text-align:center;border-radius:22px}
+.stat b{font-size:26px;font-weight:700;color:#0F172A}
+.row{padding:13px 20px;min-height:60px;background:#FFFFFF;gap:14px}
+.row + .row::before{left:72px;right:20px;border-top:1px solid var(--sep)}
+.ic{width:40px;height:40px;border-radius:16px;font-size:15px;font-weight:700}
 
-/* Mobil: Suzuvchi to'q yashil kapsula dock (iOS pastki panelga o'xshamaydi!) */
+/* One UI 7 kapsula tugmalar va tablar */
+.seg{background:#FFFFFF;border-radius:999px;padding:5px;gap:4px;box-shadow:var(--shadow)}
+.seg button{border-radius:999px;padding:9px 16px;font-weight:600;color:#5B6575}
+.seg button[aria-pressed="true"]{background:#0284C7!important;color:#FFFFFF!important;box-shadow:0 4px 12px rgba(2,132,199,.28)}
+.btn{border-radius:999px;padding:15px 22px;font-weight:700;background:#0284C7;color:#FFFFFF}
+.btn.tonal{background:rgba(2,132,199,.12);color:#0284C7}
+.search{border-radius:999px;background:#FFFFFF;box-shadow:var(--shadow)}
+.flash-face.front{background:linear-gradient(145deg,#0369A1,#0284C7 55%,#0D9488)!important;border-radius:28px}
+.flash-face.back{border-radius:28px}
+
+/* One UI 7 Pastki panel (Mobil) */
 @media (max-width:959px){
   .tabbar{
-    left:12px;right:12px;bottom:calc(10px + var(--safe-b));
-    border-radius:999px;border:1px solid rgba(253,224,71,.22);
-    background:rgba(13,38,27,.94);
-    padding:7px 8px;
-    box-shadow:0 12px 30px rgba(8,24,17,.36);
+    background:#FFFFFF;
+    border-top:1px solid var(--sep);
+    padding:8px 8px calc(8px + var(--safe-b));
+    box-shadow:0 -4px 20px rgba(15,23,42,.05);
   }
-  .tabbar a{color:rgba(220,252,231,.65);border-radius:999px;padding:4px 2px}
-  .tabbar a.on{color:#FDE047;background:rgba(253,224,71,.14)}
-  .tabbar a svg{width:22px;height:22px}
-  .view{padding-bottom:calc(112px + var(--safe-b))}
+  .tabbar a{color:#64748B;font-size:11.5px;font-weight:600;gap:4px;border-radius:999px;padding:4px 0}
+  .tabbar a svg{width:23px;height:23px;padding:3px 14px;box-sizing:content-box;border-radius:999px;transition:background .2s}
+  .tabbar a.on{color:#0284C7}
+  .tabbar a.on svg{background:rgba(2,132,199,.13);color:#0284C7}
 }
 
-/* Desktop (>= 960px): To'q o'rmon-yashil LMS Sidebar + 2 ustunli Bento kartalar */
+/* One UI 7 Desktop Sidebar (Kunduzgi oq + kapsula faol tugma) */
 @media (min-width:960px){
   .tabbar{
-    background:linear-gradient(180deg,#0B2218 0%,#123525 100%)!important;
-    border-right:1px solid rgba(253,224,71,.18)!important;
-    box-shadow:4px 0 24px rgba(8,24,17,.14)!important;
+    background:#FFFFFF!important;
+    border-right:1px solid var(--sep)!important;
+    padding:22px 16px 18px!important;
   }
-  .tb-brand{border-bottom-color:rgba(255,255,255,.12)!important}
   .tb-logo{
-    border-radius:50%!important;
-    background:linear-gradient(135deg,#D97706,#EAB308)!important;
-    color:#0B2218!important;
-    box-shadow:0 4px 14px rgba(234,179,8,.35)!important;
+    width:44px;height:44px;border-radius:16px!important;
+    background:linear-gradient(135deg,#0284C7,#0D9488)!important;
+    color:#FFFFFF!important;
+    box-shadow:0 6px 16px rgba(2,132,199,.25)!important;
   }
-  .tb-brand b{color:#ECFDF5!important}
-  .tb-brand small{color:#A7F3D0!important}
-  .sb-tog{background:rgba(255,255,255,.1)!important;border-color:rgba(255,255,255,.16)!important;color:#D1FAE5!important}
-  .sb-tog:hover{background:rgba(255,255,255,.2)!important;color:#fff!important}
-  .tabbar a{color:rgba(209,250,229,.76)!important;border-radius:14px!important}
-  .tabbar a:hover:not(.on){background:rgba(255,255,255,.09)!important;color:#fff!important}
-  .tabbar a.on{
-    background:linear-gradient(135deg,#D97706,#CA8A04)!important;
-    color:#fff!important;
-    box-shadow:0 6px 16px rgba(217,119,6,.32);
-  }
-  .tb-foot{border-top-color:rgba(255,255,255,.12)!important;color:rgba(209,250,229,.72)!important}
-
-  .sec-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-  .sec-grid .row{border-right:1px solid var(--sep)!important;border-bottom:1px solid var(--sep)!important}
+  .tabbar a{border-radius:999px!important;padding:12px 16px!important;color:#5B6575!important}
+  .tabbar a:hover:not(.on){background:#F1F5F9!important;color:#0F172A!important}
+  .tabbar a.on{background:rgba(2,132,199,.12)!important;color:#0284C7!important;font-weight:700!important}
+  .sec-grid .row{border-bottom:1px solid var(--sep)}
+  .sec-grid .row:nth-child(odd){border-right:1px solid var(--sep)}
+  .row:hover{background:#F8FAFC}
 }
+
 
