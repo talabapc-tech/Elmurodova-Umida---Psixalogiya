@@ -354,53 +354,141 @@ svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 @media print{body{padding-left:0!important}.tabbar,.nav,.seg-sticky{display:none}.view{padding:0;max-width:none}.lec,.card{box-shadow:none;border:1px solid #ddd}}
 
 /* =========================================================
-   Elmurodova Umida — Warm Editorial & Calm Therapy Dizayn
+   Elmurodova Umida — Botanical Forest & Golden Amber LMS
+   (Butunlay alohida rang, joylaşuv va kartalar arxitekturasi)
    ========================================================= */
 :root{
-  --bg:#FAF7F4; --bg2:#FFFFFF; --bg3:#F3ECE6; --fill:rgba(128,82,92,.09); --fill2:rgba(128,82,92,.16);
-  --label:#231A1D; --label2:rgba(68,50,56,.68); --label3:rgba(68,50,56,.36); --sep:rgba(128,82,92,.16);
-  --bar:rgba(250,247,244,.86); --shadow:0 2px 10px rgba(90,40,52,.06),0 10px 28px rgba(90,40,52,.05);
-  --blue:#B84A62; --green:#2E7D6B; --indigo:#7C4D8B; --orange:#D97706; --pink:#C94B72; --purple:#8B4A7E;
-  --red:#C83E3B; --teal:#1F7A8C; --yellow:#CA8A04;
-  --r:18px; --r-lg:26px;
+  --bg:#ECF2EE; --bg2:#FFFFFF; --bg3:#E2EBE5; --fill:rgba(20,83,45,.08); --fill2:rgba(20,83,45,.15);
+  --label:#0F2218; --label2:rgba(26,56,40,.68); --label3:rgba(26,56,40,.36); --sep:rgba(20,83,45,.14);
+  --bar:rgba(236,242,238,.88); --shadow:0 3px 12px rgba(13,38,27,.06),0 12px 28px rgba(13,38,27,.05);
+  --blue:#15803D; --green:#0F766E; --indigo:#166534; --orange:#C27803; --pink:#B45309; --purple:#1E6B52;
+  --red:#B91C1C; --teal:#0E7490; --yellow:#CA8A04;
+  --gold:#D97706; --forest:#0D261B;
+  --r:16px; --r-lg:24px;
 }
 @media (prefers-color-scheme:dark){
   :root[data-theme="auto"]{
-    --bg:#120E11; --bg2:#1D171B; --bg3:#282026; --fill:rgba(240,145,168,.14); --fill2:rgba(240,145,168,.24);
-    --label:#FAF3F5; --label2:rgba(245,225,232,.66); --label3:rgba(245,225,232,.34); --sep:rgba(240,165,184,.16);
-    --bar:rgba(18,14,17,.84); --shadow:none;
-    --blue:#F07590; --green:#4FD1B5; --indigo:#C084D4; --orange:#F59E0B; --pink:#F472B6; --purple:#D18CE0;
-    --red:#F87171; --teal:#56C4D8; --yellow:#FACC15;
+    --bg:#08130E; --bg2:#102119; --bg3:#183024; --fill:rgba(74,222,128,.11); --fill2:rgba(74,222,128,.2);
+    --label:#ECFDF5; --label2:rgba(209,250,229,.68); --label3:rgba(209,250,229,.34); --sep:rgba(74,222,128,.16);
+    --bar:rgba(8,19,14,.86); --shadow:none;
+    --blue:#4ADE80; --green:#2DD4BF; --indigo:#34D399; --orange:#FBBF24; --pink:#F59E0B; --purple:#6EE7B7;
+    --red:#F87171; --teal:#38BDF8; --yellow:#FDE047;
+    --gold:#F59E0B; --forest:#06120C;
   }
 }
 :root[data-theme="dark"]{
-  --bg:#120E11; --bg2:#1D171B; --bg3:#282026; --fill:rgba(240,145,168,.14); --fill2:rgba(240,145,168,.24);
-  --label:#FAF3F5; --label2:rgba(245,225,232,.66); --label3:rgba(245,225,232,.34); --sep:rgba(240,165,184,.16);
-  --bar:rgba(18,14,17,.84); --shadow:none;
-  --blue:#F07590; --green:#4FD1B5; --indigo:#C084D4; --orange:#F59E0B; --pink:#F472B6; --purple:#D18CE0;
-  --red:#F87171; --teal:#56C4D8; --yellow:#FACC15;
+  --bg:#08130E; --bg2:#102119; --bg3:#183024; --fill:rgba(74,222,128,.11); --fill2:rgba(74,222,128,.2);
+  --label:#ECFDF5; --label2:rgba(209,250,229,.68); --label3:rgba(209,250,229,.34); --sep:rgba(74,222,128,.16);
+  --bar:rgba(8,19,14,.86); --shadow:none;
+  --blue:#4ADE80; --green:#2DD4BF; --indigo:#34D399; --orange:#FBBF24; --pink:#F59E0B; --purple:#6EE7B7;
+  --red:#F87171; --teal:#38BDF8; --yellow:#FDE047;
+  --gold:#F59E0B; --forest:#06120C;
 }
 
-.large-title,.hero h1,.h2{font-family:Georgia,"Palatino Linotype","Book Antiqua",serif;letter-spacing:-.01em}
+body{
+  background-color:var(--bg);
+  background-image:radial-gradient(rgba(20,83,45,.07) 1px,transparent 1px);
+  background-size:22px 22px;
+}
+
+/* Serif akademik sarlavhalar */
+.large-title,.hero h1,.h2{font-family:Georgia,"Palatino Linotype",serif;letter-spacing:-.015em}
+.section-h{color:var(--indigo);font-weight:700;letter-spacing:.06em;margin:26px 4px 10px}
+
+/* Asimmetrik zumrad-oltin Hero banner */
 .hero{
-  background:linear-gradient(135deg,#5E2336 0%,#9E3B52 46%,#C86D5E 100%);
-  border:1px solid rgba(255,255,255,.16);
-  padding:26px 24px 24px;
+  background:linear-gradient(125deg,#0B2419 0%,#14532D 58%,#1F6F4A 100%);
+  border:1px solid rgba(250,204,21,.28);
+  border-left:6px solid #EAB308;
+  border-radius:var(--r-lg);
+  padding:28px 26px 24px;
+  box-shadow:0 14px 34px rgba(11,36,25,.22);
 }
 .hero::after{
-  width:240px;height:240px;right:-60px;top:-70px;
-  background:radial-gradient(circle,rgba(255,232,214,.28) 0%,transparent 70%);
+  width:210px;height:210px;right:18px;top:50%;transform:translateY(-50%);
+  border-radius:50%;background:none;
+  border:2px dashed rgba(253,224,71,.28);
 }
 .hero::before{
-  content:"Ψ";right:22px;bottom:-18px;font:700 132px/1 Georgia,serif;color:rgba(255,245,240,.14);
+  content:"Ψ";right:64px;top:50%;bottom:auto;transform:translateY(-52%);
+  font:700 104px/1 Georgia,serif;color:rgba(253,224,71,.26);
 }
-.hero .chip{background:rgba(255,248,244,.18);border:1px solid rgba(255,255,255,.22)}
-.group,.card,.stat{border:1px solid var(--sep)}
-.ic{border-radius:12px}
-.tb-logo{border-radius:50%;background:linear-gradient(135deg,#9E3B52,#C86D5E)!important}
-.seg{border-radius:14px;padding:3px}
-.seg button{border-radius:11px}
-.flash-face.front{background:linear-gradient(145deg,#7A2940,#B84A62 60%,#D07B66)!important}
-@media (hover:hover){
-  .row:hover{background:color-mix(in srgb,var(--blue) 5%,var(--bg2))}
+.hero small{color:#FDE68A;letter-spacing:.08em}
+.hero .chip{background:rgba(253,224,71,.16);border:1px solid rgba(253,224,71,.34);color:#FEF9C3}
+
+/* Statistika kartalari — oltin-yashil tepa chiziqli */
+.stat{border:1px solid var(--sep);border-top:4px solid var(--indigo);border-radius:16px;padding:14px 14px 12px}
+.stat:nth-child(even){border-top-color:var(--gold)}
+.stat b{font-family:Georgia,serif}
+
+/* Segmented control -> Yengil kapsula tablar */
+.seg{background:var(--bg2);border:1px solid var(--sep);border-radius:999px;padding:4px;gap:4px;box-shadow:var(--shadow)}
+.seg button{border-radius:999px;padding:8px 14px;font-weight:600;color:var(--label2)}
+.seg button[aria-pressed="true"]{background:var(--indigo)!important;color:#fff!important;box-shadow:0 4px 12px rgba(20,83,45,.28)}
+:root[data-theme="dark"] .seg button[aria-pressed="true"]{background:#16A34A!important;color:#052E16!important}
+
+/* Mavzular ro'yxati -> Mustaqil Bento kartalar (iOS ro'yxatiga o'xshamaydi!) */
+.group{background:var(--bg2);border:1px solid var(--sep);border-radius:18px}
+.group:has(.sec-grid){background:transparent;border:0;box-shadow:none;overflow:visible}
+.sec-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.sec-grid .row{
+  border-radius:16px;
+  border:1px solid var(--sep);
+  border-left:5px solid var(--c,var(--indigo));
+  box-shadow:var(--shadow);
+  padding:14px 16px;
+  transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;
 }
+.sec-grid .row + .row::before{display:none!important}
+.sec-grid .row:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(13,38,27,.12);border-color:var(--indigo)}
+.ic{border-radius:50%;box-shadow:0 3px 8px rgba(0,0,0,.14)}
+.card,.lec{border:1px solid var(--sep);border-radius:18px}
+.lec{border-top:3px solid var(--indigo)}
+.flash-face.front{background:linear-gradient(145deg,#0B2419,#15803D 62%,#CA8A04)!important}
+
+/* Mobil: Suzuvchi to'q yashil kapsula dock (iOS pastki panelga o'xshamaydi!) */
+@media (max-width:959px){
+  .tabbar{
+    left:12px;right:12px;bottom:calc(10px + var(--safe-b));
+    border-radius:999px;border:1px solid rgba(253,224,71,.22);
+    background:rgba(13,38,27,.94);
+    padding:7px 8px;
+    box-shadow:0 12px 30px rgba(8,24,17,.36);
+  }
+  .tabbar a{color:rgba(220,252,231,.65);border-radius:999px;padding:4px 2px}
+  .tabbar a.on{color:#FDE047;background:rgba(253,224,71,.14)}
+  .tabbar a svg{width:22px;height:22px}
+  .view{padding-bottom:calc(112px + var(--safe-b))}
+}
+
+/* Desktop (>= 960px): To'q o'rmon-yashil LMS Sidebar + 2 ustunli Bento kartalar */
+@media (min-width:960px){
+  .tabbar{
+    background:linear-gradient(180deg,#0B2218 0%,#123525 100%)!important;
+    border-right:1px solid rgba(253,224,71,.18)!important;
+    box-shadow:4px 0 24px rgba(8,24,17,.14)!important;
+  }
+  .tb-brand{border-bottom-color:rgba(255,255,255,.12)!important}
+  .tb-logo{
+    border-radius:50%!important;
+    background:linear-gradient(135deg,#D97706,#EAB308)!important;
+    color:#0B2218!important;
+    box-shadow:0 4px 14px rgba(234,179,8,.35)!important;
+  }
+  .tb-brand b{color:#ECFDF5!important}
+  .tb-brand small{color:#A7F3D0!important}
+  .sb-tog{background:rgba(255,255,255,.1)!important;border-color:rgba(255,255,255,.16)!important;color:#D1FAE5!important}
+  .sb-tog:hover{background:rgba(255,255,255,.2)!important;color:#fff!important}
+  .tabbar a{color:rgba(209,250,229,.76)!important;border-radius:14px!important}
+  .tabbar a:hover:not(.on){background:rgba(255,255,255,.09)!important;color:#fff!important}
+  .tabbar a.on{
+    background:linear-gradient(135deg,#D97706,#CA8A04)!important;
+    color:#fff!important;
+    box-shadow:0 6px 16px rgba(217,119,6,.32);
+  }
+  .tb-foot{border-top-color:rgba(255,255,255,.12)!important;color:rgba(209,250,229,.72)!important}
+
+  .sec-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .sec-grid .row{border-right:1px solid var(--sep)!important;border-bottom:1px solid var(--sep)!important}
+}
+
