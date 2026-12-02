@@ -752,7 +752,7 @@
       switchRow('swExR', 'Töğri javobda ham izoh körsatiş', 'Bilimni mustahkamlaş uçun har savoldan keyin izoh çiqadi', exR) +
       '</div>' +
       (isHttp ? '<div class="section-h">Oflayn yuklab oliş</div><div class="group">' +
-        '<a class="row c-blue" href="https://github.com/talabapc-tech/Elmurodova-Umida---Psixologiya/archive/refs/heads/main.zip" target="_blank" rel="noopener"><div class="ic">' + ic('download') + '</div><div class="grow"><div class="t">Kompyuter uçun yuklab oliş (ZIP)</div><div class="s">Arxivni yeçib, index.html ni oçing — internetsiz işlaydi</div></div>' + ic('chev', 'chev') + '</a></div>' : '') +
+        '<a class="row c-blue" href="https://github.com/talabapc-tech/Elmurodova-Umida---Psixalogiya/archive/refs/heads/main.zip" target="_blank" rel="noopener"><div class="ic">' + ic('download') + '</div><div class="grow"><div class="t">Kompyuter uçun yuklab oliş (ZIP)</div><div class="s">Arxivni yeçib, index.html ni oçing — internetsiz işlaydi</div></div>' + ic('chev', 'chev') + '</a></div>' : '') +
       '<div class="section-h">Maʼlumotlar va zaxira</div><div class="group">' +
       '<button class="row c-blue" id="stExp"><div class="ic">' + ic('download') + '</div><div class="grow"><div class="t">Natijalarni zaxiralaş (JSON)</div><div class="s">Örganilgan mavzular va test natijalarini faylga saqlaş</div></div>' + ic('chev', 'chev') + '</button>' +
       '<button class="row c-teal" id="stImp"><div class="ic">' + ic('flip') + '</div><div class="grow"><div class="t">Zaxiradan tiklaş</div><div class="s">Avval saqlangan JSON faylni yuklaş</div></div>' + ic('chev', 'chev') + '</button>' +
