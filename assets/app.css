@@ -354,18 +354,19 @@ svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 @media print{body{padding-left:0!important}.tabbar,.nav,.seg-sticky{display:none}.view{padding:0;max-width:none}.lec,.card{box-shadow:none;border:1px solid #ddd}}
 
 /* =========================================================
-   Elmurodova Umida — Samsung One UI 7 (Faqat Kunduzgi Rejim)
+   Elmurodova Umida — Samsung One UI 7 (Kunduzgi Coral-Peach)
+   Yuqori gorizontal One UI panel + 3 ustunli vidjet kartalar
    ========================================================= */
 :root,
 :root[data-theme="auto"],
 :root[data-theme="light"],
 :root[data-theme="dark"]{
-  --bg:#F4F6F9; --bg2:#FFFFFF; --bg3:#EEF2F6; --fill:rgba(2,132,199,.07); --fill2:rgba(2,132,199,.14);
-  --label:#111827; --label2:#5B6575; --label3:#9CA3AF; --sep:rgba(15,23,42,.08);
-  --bar:rgba(244,246,249,.92); --shadow:0 2px 10px rgba(15,23,42,.04),0 8px 24px rgba(15,23,42,.04);
-  --blue:#0284C7; --green:#16A34A; --indigo:#0284C7; --orange:#EA580C; --pink:#DB2777; --purple:#7C3AED;
+  --bg:#F7F5F2; --bg2:#FFFFFF; --bg3:#F0ECE6; --fill:rgba(232,93,63,.08); --fill2:rgba(232,93,63,.16);
+  --label:#1C1917; --label2:#665E58; --label3:#A8A09A; --sep:rgba(28,25,23,.08);
+  --bar:rgba(247,245,242,.92); --shadow:0 2px 10px rgba(120,60,30,.05),0 10px 26px rgba(120,60,30,.05);
+  --blue:#E85D3F; --green:#15803D; --indigo:#E85D3F; --orange:#D97706; --pink:#DB2777; --purple:#9333EA;
   --red:#DC2626; --teal:#0D9488; --yellow:#CA8A04;
-  --r:26px; --r-lg:30px;
+  --r:26px; --r-lg:32px;
   --font:"SamsungOne","Samsung Sans","SamsungOneUI","Roboto","Segoe UI Variable","Segoe UI",system-ui,-apple-system,sans-serif;
   color-scheme:light!important;
 }
@@ -373,93 +374,143 @@ svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke
   :root,
   :root[data-theme="auto"],
   :root[data-theme="dark"]{
-    --bg:#F4F6F9; --bg2:#FFFFFF; --bg3:#EEF2F6; --fill:rgba(2,132,199,.07); --fill2:rgba(2,132,199,.14);
-    --label:#111827; --label2:#5B6575; --label3:#9CA3AF; --sep:rgba(15,23,42,.08);
-    --bar:rgba(244,246,249,.92); --shadow:0 2px 10px rgba(15,23,42,.04),0 8px 24px rgba(15,23,42,.04);
-    --blue:#0284C7; --green:#16A34A; --indigo:#0284C7; --orange:#EA580C; --pink:#DB2777; --purple:#7C3AED;
+    --bg:#F7F5F2; --bg2:#FFFFFF; --bg3:#F0ECE6; --fill:rgba(232,93,63,.08); --fill2:rgba(232,93,63,.16);
+    --label:#1C1917; --label2:#665E58; --label3:#A8A09A; --sep:rgba(28,25,23,.08);
+    --bar:rgba(247,245,242,.92); --shadow:0 2px 10px rgba(120,60,30,.05),0 10px 26px rgba(120,60,30,.05);
+    --blue:#E85D3F; --green:#15803D; --indigo:#E85D3F; --orange:#D97706; --pink:#DB2777; --purple:#9333EA;
     --red:#DC2626; --teal:#0D9488; --yellow:#CA8A04;
     color-scheme:light!important;
   }
 }
 
-body{background:#F4F6F9;color:#111827;font-family:var(--font);letter-spacing:-.005em}
+body{background:#F7F5F2;color:#1C1917;font-family:var(--font);letter-spacing:-.005em}
 
-/* One UI 7 Viewing Area (kengaytirilgan yumşoq sarlavha) */
-.large-title{font-size:36px;font-weight:700;letter-spacing:-.02em;padding:10px 6px 8px;color:#0F172A}
-.eyebrow{font-size:13px;font-weight:700;color:#0284C7;letter-spacing:.04em;margin-left:6px}
-.section-h{font-size:13.5px;font-weight:700;text-transform:none;color:#0284C7;margin:24px 18px 8px;letter-spacing:0}
-.h2{font-size:23px;font-weight:700;letter-spacing:-.015em;color:#0F172A}
+/* One UI 7 keng sarlavhalar */
+.large-title{font-size:36px;font-weight:800;letter-spacing:-.025em;padding:8px 4px;color:#1C1917}
+.eyebrow{font-size:13px;font-weight:700;color:#E85D3F;letter-spacing:.05em;margin-left:4px}
+.section-h{font-size:14px;font-weight:700;text-transform:none;color:#E85D3F;margin:26px 8px 10px}
+.h2{font-size:23px;font-weight:800;letter-spacing:-.015em;color:#1C1917}
 
-/* One UI 7 Hero — yumşoq osmon-moviy va zumrad gradient */
+/* YORUG' PASTEL-KORALL ONE UI HERO (qorong'i banner emas!) */
 .hero{
-  border-radius:30px;
-  padding:28px 26px 24px;
-  background:linear-gradient(135deg,#0369A1 0%,#0284C7 48%,#0D9488 100%);
-  box-shadow:0 12px 32px rgba(2,132,199,.22);
-  border:0;
+  border-radius:32px;
+  padding:30px 28px 26px;
+  background:radial-gradient(90% 120% at 95% 15%,#FFD8CC 0%,#FFF1EB 45%,#FFFFFF 100%);
+  color:#1C1917;
+  border:1px solid rgba(232,93,63,.18);
+  box-shadow:0 12px 32px rgba(232,93,63,.10);
 }
-.hero::after{width:220px;height:220px;right:-40px;top:-50px;background:rgba(255,255,255,.14);border-radius:50%}
-.hero::before{content:"Ψ";right:24px;bottom:-16px;font:700 124px/1 Georgia,serif;color:rgba(255,255,255,.16)}
-.hero .chip{background:rgba(255,255,255,.22);color:#fff;border-radius:999px;padding:6px 13px;font-weight:600}
+.hero::after{
+  width:150px;height:150px;right:24px;top:50%;transform:translateY(-50%);
+  border-radius:38px;
+  background:linear-gradient(135deg,#FF8A65,#E85D3F);
+  box-shadow:0 14px 28px rgba(232,93,63,.28);
+}
+.hero::before{
+  content:"Ψ";right:68px;top:50%;bottom:auto;transform:translateY(-52%);z-index:2;
+  font:700 78px/1 Georgia,serif;color:#FFFFFF;
+}
+.hero small{color:#E85D3F;opacity:1;font-weight:700;letter-spacing:.06em}
+.hero h1{color:#1C1917;font-size:28px;font-weight:800}
+.hero p{color:#57504B;opacity:1}
+.hero .chip{background:rgba(232,93,63,.12);color:#C24127;font-weight:700;border-radius:999px;padding:6px 14px;backdrop-filter:none}
+@media (max-width:640px){
+  .hero::after{width:84px;height:84px;right:16px;top:18px;transform:none;border-radius:24px}
+  .hero::before{right:40px;top:36px;transform:none;font-size:44px}
+}
 
-/* One UI 7 yumaloq oq kartalar va squircle ikonkalar */
-.group,.card,.lec,.stat{
-  background:#FFFFFF;
-  border-radius:26px;
-  border:0;
-  box-shadow:var(--shadow);
-}
+/* One UI 7 yumaloq kartalar va squircle tugmalar */
+.group,.card,.lec,.stat{background:#FFFFFF;border-radius:26px;border:1px solid rgba(28,25,23,.06);box-shadow:var(--shadow)}
 .group{padding:6px 0;overflow:hidden}
-.card,.lec{padding:20px}
-.stat{padding:16px 12px;text-align:center;border-radius:22px}
-.stat b{font-size:26px;font-weight:700;color:#0F172A}
-.row{padding:13px 20px;min-height:60px;background:#FFFFFF;gap:14px}
-.row + .row::before{left:72px;right:20px;border-top:1px solid var(--sep)}
-.ic{width:40px;height:40px;border-radius:16px;font-size:15px;font-weight:700}
+.card,.lec{padding:22px}
+.stat{padding:18px 12px;text-align:center;border-radius:24px}
+.stat b{font-size:28px;font-weight:800;color:#E85D3F}
+.row{padding:14px 18px;min-height:60px;background:#FFFFFF;gap:14px}
+.row + .row::before{left:70px;right:18px;border-top:1px solid var(--sep)}
+.ic{width:42px;height:42px;border-radius:16px;font-size:15px;font-weight:700}
 
-/* One UI 7 kapsula tugmalar va tablar */
-.seg{background:#FFFFFF;border-radius:999px;padding:5px;gap:4px;box-shadow:var(--shadow)}
-.seg button{border-radius:999px;padding:9px 16px;font-weight:600;color:#5B6575}
-.seg button[aria-pressed="true"]{background:#0284C7!important;color:#FFFFFF!important;box-shadow:0 4px 12px rgba(2,132,199,.28)}
-.btn{border-radius:999px;padding:15px 22px;font-weight:700;background:#0284C7;color:#FFFFFF}
-.btn.tonal{background:rgba(2,132,199,.12);color:#0284C7}
-.search{border-radius:999px;background:#FFFFFF;box-shadow:var(--shadow)}
-.flash-face.front{background:linear-gradient(145deg,#0369A1,#0284C7 55%,#0D9488)!important;border-radius:28px}
+/* Kapsula tablar va tugmalar */
+.seg{background:#FFFFFF;border-radius:999px;padding:5px;gap:4px;border:1px solid rgba(28,25,23,.07);box-shadow:var(--shadow)}
+.seg button{border-radius:999px;padding:9px 16px;font-weight:700;color:#665E58}
+.seg button[aria-pressed="true"]{background:#E85D3F!important;color:#FFFFFF!important;box-shadow:0 4px 14px rgba(232,93,63,.30)}
+.btn{border-radius:999px;padding:15px 22px;font-weight:700;background:#E85D3F;color:#FFFFFF}
+.btn.tonal{background:rgba(232,93,63,.12);color:#C24127}
+.search{border-radius:999px;background:#FFFFFF;border:1px solid rgba(28,25,23,.07);box-shadow:var(--shadow)}
+.flash-face.front{background:linear-gradient(145deg,#E85D3F,#F97316 65%,#F59E0B)!important;border-radius:28px}
 .flash-face.back{border-radius:28px}
 
-/* One UI 7 Pastki panel (Mobil) */
+/* Mavzular -> Mustaqil One UI Vidjet kartalar */
+.group:has(.sec-grid){background:transparent;border:0;box-shadow:none;padding:0;overflow:visible}
+.sec-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.sec-grid .row{
+  border-radius:24px;border:1px solid rgba(28,25,23,.07);box-shadow:var(--shadow);
+  padding:16px 18px;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;
+}
+.sec-grid .row + .row::before{display:none!important}
+.sec-grid .row:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(232,93,63,.13);border-color:rgba(232,93,63,.35)}
+
+/* Mobil: Suzuvchi oq One UI 7 kapsula dock */
 @media (max-width:959px){
   .tabbar{
-    background:#FFFFFF;
-    border-top:1px solid var(--sep);
-    padding:8px 8px calc(8px + var(--safe-b));
-    box-shadow:0 -4px 20px rgba(15,23,42,.05);
+    left:12px;right:12px;bottom:calc(10px + var(--safe-b));
+    border-radius:999px;border:1px solid rgba(28,25,23,.08);
+    background:rgba(255,255,255,.96);padding:7px 8px;
+    box-shadow:0 10px 28px rgba(28,25,23,.12);
   }
-  .tabbar a{color:#64748B;font-size:11.5px;font-weight:600;gap:4px;border-radius:999px;padding:4px 0}
-  .tabbar a svg{width:23px;height:23px;padding:3px 14px;box-sizing:content-box;border-radius:999px;transition:background .2s}
-  .tabbar a.on{color:#0284C7}
-  .tabbar a.on svg{background:rgba(2,132,199,.13);color:#0284C7}
+  .tabbar a{color:#78716C;font-size:11px;font-weight:700;gap:3px;border-radius:999px;padding:5px 2px}
+  .tabbar a.on{color:#E85D3F;background:rgba(232,93,63,.12)}
+  .tabbar a svg{width:22px;height:22px}
 }
 
-/* One UI 7 Desktop Sidebar (Kunduzgi oq + kapsula faol tugma) */
+/* DESKTOP (>= 960px): CHAP SIDEBAR YO'Q! Yuqori gorizontal One UI panel + 3 ustunli vidjet kartalar */
 @media (min-width:960px){
+  body{padding-left:0!important;padding-top:86px!important}
+  .nav{top:74px!important}
+  .nav-in,.view{max-width:1180px!important;padding-left:28px!important;padding-right:28px!important}
+  .seg-sticky{top:128px!important}
+
   .tabbar{
-    background:#FFFFFF!important;
-    border-right:1px solid var(--sep)!important;
-    padding:22px 16px 18px!important;
+    position:fixed!important;top:12px!important;left:50%!important;right:auto!important;bottom:auto!important;
+    transform:translateX(-50%)!important;
+    width:min(1124px,calc(100% - 40px))!important;height:62px!important;
+    flex-direction:row!important;align-items:center!important;justify-content:space-between!important;
+    padding:0 14px 0 12px!important;gap:12px!important;
+    background:rgba(255,255,255,.94)!important;
+    -webkit-backdrop-filter:blur(18px)!important;backdrop-filter:blur(18px)!important;
+    border:1px solid rgba(28,25,23,.08)!important;border-radius:999px!important;
+    box-shadow:0 8px 28px rgba(28,25,23,.08)!important;
+    z-index:50!important;
   }
+  .tb-brand{display:flex!important;align-items:center;gap:10px;padding:0!important;margin:0!important;border:0!important}
   .tb-logo{
-    width:44px;height:44px;border-radius:16px!important;
-    background:linear-gradient(135deg,#0284C7,#0D9488)!important;
-    color:#FFFFFF!important;
-    box-shadow:0 6px 16px rgba(2,132,199,.25)!important;
+    width:40px;height:40px;border-radius:50%!important;
+    background:linear-gradient(135deg,#FF8A65,#E85D3F)!important;color:#fff!important;
+    box-shadow:0 4px 12px rgba(232,93,63,.3)!important;
   }
-  .tabbar a{border-radius:999px!important;padding:12px 16px!important;color:#5B6575!important}
-  .tabbar a:hover:not(.on){background:#F1F5F9!important;color:#0F172A!important}
-  .tabbar a.on{background:rgba(2,132,199,.12)!important;color:#0284C7!important;font-weight:700!important}
-  .sec-grid .row{border-bottom:1px solid var(--sep)}
-  .sec-grid .row:nth-child(odd){border-right:1px solid var(--sep)}
-  .row:hover{background:#F8FAFC}
+  .sb-tog{display:none!important}
+  .tb-links{display:flex!important;flex-direction:row!important;align-items:center!important;gap:4px!important;flex:0 0 auto!important}
+  .tabbar a{
+    flex:0 0 auto!important;flex-direction:row!important;gap:7px!important;
+    padding:9px 15px!important;min-height:40px!important;
+    border-radius:999px!important;font-size:14px!important;font-weight:600!important;color:#57504B!important;
+  }
+  .tabbar a svg{width:18px!important;height:18px!important}
+  .tabbar a:hover:not(.on){background:rgba(232,93,63,.08)!important;color:#1C1917!important}
+  .tabbar a.on{background:#E85D3F!important;color:#FFFFFF!important;box-shadow:0 4px 12px rgba(232,93,63,.28)}
+  .tb-foot{display:none!important}
+
+  /* 3 ustunli vertikal One UI vidjet kartalar */
+  .sec-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+  .sec-grid .row{
+    flex-direction:column!important;align-items:flex-start!important;justify-content:space-between!important;
+    min-height:142px!important;padding:18px!important;
+    border:1px solid rgba(28,25,23,.07)!important;
+  }
+  .sec-grid .row .chev{display:none!important}
+  .sec-grid .row .grow{width:100%}
+  .sec-grid .row .t{font-weight:700;font-size:15.5px;line-height:1.35}
+  .sec-grid .row .done-dot{position:absolute;top:16px;right:16px}
 }
+
 
 
